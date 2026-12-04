@@ -5,10 +5,10 @@ Known for his down-to-earth style and direct approach to public service.
 
 <!-- VIDEOS_START -->
 <div class="video-entry">
-<h3><a href="https://www.youtube.com/watch?v=S5uF5cBBLOE">UPAH PEKERJA PROYEK JEMBATAN KURANG 40 RIBU | KDM TEGUR PIMPRO</a></h3>
-<p class="video-date">December 3, 2026</p>
-<iframe class="video-embed" src="https://www.youtube.com/embed/S5uF5cBBLOE?rel=0" title="UPAH PEKERJA PROYEK JEMBATAN KURANG 40 RIBU | KDM TEGUR PIMPRO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-<p class="video-link"><a href="https://www.youtube.com/watch?v=S5uF5cBBLOE">▶ Watch on YouTube</a></p>
+<h3><a href="https://www.youtube.com/watch?v=Xko41RdiP50">INI CERITA BELANDA DEPOK | KDM DAN WALKOT DEPOK SEGERA TATA KAWASAN IKONIK</a></h3>
+<p class="video-date">December 4, 2026</p>
+<iframe class="video-embed" src="https://www.youtube.com/embed/Xko41RdiP50?rel=0" title="INI CERITA BELANDA DEPOK | KDM DAN WALKOT DEPOK SEGERA TATA KAWASAN IKONIK" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<p class="video-link"><a href="https://www.youtube.com/watch?v=Xko41RdiP50">▶ Watch on YouTube</a></p>
 <p class="video-description">====================================
 -
 -
@@ -25,10 +25,10 @@ Selain itu kebahagiaan kita bersama adalah yang paling utama. Karena sesungguhny
 </div>
 
 <div class="video-entry">
-<h3><a href="https://www.youtube.com/watch?v=JN9y3LmROWE">WARGA MENGELUH LONGSOR | PENEBANGAN KAYU MASIH BERLANGSUNG | KDM UBAH TANGIS JADI TAWA</a></h3>
-<p class="video-date">December 3, 2026</p>
-<iframe class="video-embed" src="https://www.youtube.com/embed/JN9y3LmROWE?rel=0" title="WARGA MENGELUH LONGSOR | PENEBANGAN KAYU MASIH BERLANGSUNG | KDM UBAH TANGIS JADI TAWA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-<p class="video-link"><a href="https://www.youtube.com/watch?v=JN9y3LmROWE">▶ Watch on YouTube</a></p>
+<h3><a href="https://www.youtube.com/watch?v=ShHC7sDxJo0">TAHAN TANGIS | KDM SALAMI 33 ORANG PAHLAWAN KAHIRUPAN</a></h3>
+<p class="video-date">December 4, 2026</p>
+<iframe class="video-embed" src="https://www.youtube.com/embed/ShHC7sDxJo0?rel=0" title="TAHAN TANGIS | KDM SALAMI 33 ORANG PAHLAWAN KAHIRUPAN" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<p class="video-link"><a href="https://www.youtube.com/watch?v=ShHC7sDxJo0">▶ Watch on YouTube</a></p>
 <p class="video-description">====================================
 -
 -
@@ -45,10 +45,10 @@ Selain itu kebahagiaan kita bersama adalah yang paling utama. Karena sesungguhny
 </div>
 
 <div class="video-entry">
-<h3><a href="https://www.youtube.com/watch?v=h_SHBCIcpHc">SEMPAT SEKOLAH DI NEGERI | PINDAH SEKOLAH DGN ALASAN INGIN DEKAT | REZA MEN1NGG4L D1KER0Y0K TEMANNYA</a></h3>
-<p class="video-date">December 2, 2026</p>
-<iframe class="video-embed" src="https://www.youtube.com/embed/h_SHBCIcpHc?rel=0" title="SEMPAT SEKOLAH DI NEGERI | PINDAH SEKOLAH DGN ALASAN INGIN DEKAT | REZA MEN1NGG4L D1KER0Y0K TEMANNYA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-<p class="video-link"><a href="https://www.youtube.com/watch?v=h_SHBCIcpHc">▶ Watch on YouTube</a></p>
+<h3><a href="https://www.youtube.com/watch?v=adu3Wi5u2Xk">EMAK-EMAK DI PADANG BAHAGIA KETEMU KDM | TANGIS TUKANG JENGKOL | JUALAN SEPI, SUAMI STR0KE</a></h3>
+<p class="video-date">December 4, 2026</p>
+<iframe class="video-embed" src="https://www.youtube.com/embed/adu3Wi5u2Xk?rel=0" title="EMAK-EMAK DI PADANG BAHAGIA KETEMU KDM | TANGIS TUKANG JENGKOL | JUALAN SEPI, SUAMI STR0KE" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<p class="video-link"><a href="https://www.youtube.com/watch?v=adu3Wi5u2Xk">▶ Watch on YouTube</a></p>
 <p class="video-description">====================================
 -
 -
@@ -61,6 +61,6 @@ Selain itu kebahagiaan kita bersama adalah yang paling utama. Karena sesungguhny
 -
 #kangdedimulyadi
 #dedimulyadi
-#kdm #sekolah</p>
+#kdm #bahagia</p>
 </div>
 <!-- VIDEOS_END -->
