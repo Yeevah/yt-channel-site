@@ -5,10 +5,10 @@ Known for his down-to-earth style and direct approach to public service.
 
 <!-- VIDEOS_START -->
 <div class="video-entry">
-<h3><a href="https://www.youtube.com/watch?v=ObH_JxOt5UE">HADIRI ANUGERAH DAERAH TERINOVATIF | KDM BIKIN BAHAGIA SOPIR RENTAL</a></h3>
-<p class="video-date">December 5, 2026</p>
-<iframe class="video-embed" src="https://www.youtube.com/embed/ObH_JxOt5UE?rel=0" title="HADIRI ANUGERAH DAERAH TERINOVATIF | KDM BIKIN BAHAGIA SOPIR RENTAL" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-<p class="video-link"><a href="https://www.youtube.com/watch?v=ObH_JxOt5UE">▶ Watch on YouTube</a></p>
+<h3><a href="https://www.youtube.com/watch?v=ejcuclCfv3I">JUALAN RAMBUTAN NYI HYANG MAKIN LARIS | PILKADES DIGITAL SELESAI DIGELAR</a></h3>
+<p class="video-date">December 6, 2026</p>
+<iframe class="video-embed" src="https://www.youtube.com/embed/ejcuclCfv3I?rel=0" title="JUALAN RAMBUTAN NYI HYANG MAKIN LARIS | PILKADES DIGITAL SELESAI DIGELAR" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<p class="video-link"><a href="https://www.youtube.com/watch?v=ejcuclCfv3I">▶ Watch on YouTube</a></p>
 <p class="video-description">====================================
 -
 -
@@ -25,10 +25,10 @@ Selain itu kebahagiaan kita bersama adalah yang paling utama. Karena sesungguhny
 </div>
 
 <div class="video-entry">
-<h3><a href="https://www.youtube.com/watch?v=-PS3-8_yAmE">NYI HYANG JUAL SENDIRI HASIL PANEN RAMBUTAN DI LEMBUR PAKUAN</a></h3>
-<p class="video-date">December 5, 2026</p>
-<iframe class="video-embed" src="https://www.youtube.com/embed/-PS3-8_yAmE?rel=0" title="NYI HYANG JUAL SENDIRI HASIL PANEN RAMBUTAN DI LEMBUR PAKUAN" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-<p class="video-link"><a href="https://www.youtube.com/watch?v=-PS3-8_yAmE">▶ Watch on YouTube</a></p>
+<h3><a href="https://www.youtube.com/watch?v=Hhf2QD-nPjY">KAWASAN BELANDA DEPOK SEGERA DITATA | KDM TEGUR KEBIASAAN JOROK PEDAGANG KOTORI DRAINASE</a></h3>
+<p class="video-date">December 6, 2026</p>
+<iframe class="video-embed" src="https://www.youtube.com/embed/Hhf2QD-nPjY?rel=0" title="KAWASAN BELANDA DEPOK SEGERA DITATA | KDM TEGUR KEBIASAAN JOROK PEDAGANG KOTORI DRAINASE" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<p class="video-link"><a href="https://www.youtube.com/watch?v=Hhf2QD-nPjY">▶ Watch on YouTube</a></p>
 <p class="video-description">====================================
 -
 -
@@ -41,14 +41,14 @@ Selain itu kebahagiaan kita bersama adalah yang paling utama. Karena sesungguhny
 -
 #kangdedimulyadi
 #dedimulyadi
-#kdm #panen</p>
+#kdm #depok</p>
 </div>
 
 <div class="video-entry">
-<h3><a href="https://www.youtube.com/watch?v=Xko41RdiP50">INI CERITA BELANDA DEPOK | KDM DAN WALKOT DEPOK SEGERA TATA KAWASAN IKONIK</a></h3>
-<p class="video-date">December 4, 2026</p>
-<iframe class="video-embed" src="https://www.youtube.com/embed/Xko41RdiP50?rel=0" title="INI CERITA BELANDA DEPOK | KDM DAN WALKOT DEPOK SEGERA TATA KAWASAN IKONIK" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-<p class="video-link"><a href="https://www.youtube.com/watch?v=Xko41RdiP50">▶ Watch on YouTube</a></p>
+<h3><a href="https://www.youtube.com/watch?v=ObH_JxOt5UE">HADIRI ANUGERAH DAERAH TERINOVATIF | KDM BIKIN BAHAGIA SOPIR RENTAL</a></h3>
+<p class="video-date">December 5, 2026</p>
+<iframe class="video-embed" src="https://www.youtube.com/embed/ObH_JxOt5UE?rel=0" title="HADIRI ANUGERAH DAERAH TERINOVATIF | KDM BIKIN BAHAGIA SOPIR RENTAL" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<p class="video-link"><a href="https://www.youtube.com/watch?v=ObH_JxOt5UE">▶ Watch on YouTube</a></p>
 <p class="video-description">====================================
 -
 -
